@@ -1,0 +1,9 @@
+// Author:- Nidhi Kapoor
+//Roll no:- IT-076
+#include<stdio.h>
+int main()
+{
+ printf("Hello World");
+ 
+ return 0;
+}
